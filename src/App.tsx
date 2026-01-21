@@ -1,5 +1,6 @@
 import { Box, Typography } from '@mui/material';
 import DataListReactQuery from './challenges/data-fetching/DataListReactQuery';
+import { FeatureFlagsPropDrilling } from './challenges/feature-flags-prop-drilling';
 
 function App() {
   return (
@@ -16,10 +17,11 @@ function App() {
       }}
     >
       <Typography variant="h4" component="h4">
-        Hacker News Dashboard
+        React Challenges
       </Typography>
 
-      <DataListReactQuery />
+      {/* <DataListReactQuery /> */}
+      <FeatureFlagsPropDrilling />
     </Box>
   );
 }
